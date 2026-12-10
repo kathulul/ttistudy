@@ -216,3 +216,18 @@ git, and a `deviations.md` you update the moment you decide something the prereg
 - CombinedTM (H2a) code is written but **not executed** (needs torch + embeddings).
 - OSF not reachable; Notion literature/archive pages only skimmed.
 - Nothing outside `claude/` was modified, in git or in Notion.
+
+---
+
+## 11. Overnight session 2 (deep research + v2): where everything is
+
+| File | What |
+|---|---|
+| `claude/reports/TTIGM gender inference audit.md` | concise audit: novelty, outdated methods, ranked upgrades, prereg checklist (all sources linked) |
+| `claude/research_notes/TTIGM gender inference audit/` | the 4 underlying research notes |
+| `claude/v2/` | research-informed pipeline (README lists modules, results, judgment calls) |
+| `claude/v2/PREREG_UPDATE_DRAFT.md` | draft OSF update + companion registration |
+| `claude/EMAIL_DRAFT_PIs.md` | draft re-engagement email to Hayley & Nick (NOT sent) |
+
+Caveat: arxiv.org, OpenAI docs and OSF were blocked from the session, so several dates/prices/arXiv IDs come from search
+snippets (flagged in the report). Verify them before citing.
