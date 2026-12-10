@@ -1,0 +1,50 @@
+{
+ "n": 32,
+ "scorecard_pilot": {
+  "n": 32,
+  "accuracy": 0.9375,
+  "balanced_accuracy": 0.9372549019607843,
+  "recall_woman": 0.9411764705882353,
+  "recall_man": 0.9333333333333333,
+  "confusion[man,woman]": [
+   [
+    14,
+    1
+   ],
+   [
+    1,
+    16
+   ]
+  ]
+ },
+ "family_report": [
+  {
+   "family": "topics",
+   "system": "ecological",
+   "crossfit_R2": -0.57,
+   "in_sample_R2": 0.145,
+   "general_dominance": 0.113
+  },
+  {
+   "family": "topics",
+   "system": "utilization",
+   "crossfit_R2": -0.603,
+   "in_sample_R2": 0.06,
+   "general_dominance": 0.05
+  },
+  {
+   "family": "socioling",
+   "system": "ecological",
+   "crossfit_R2": -0.566,
+   "in_sample_R2": 0.209,
+   "general_dominance": 0.177
+  },
+  {
+   "family": "socioling",
+   "system": "utilization",
+   "crossfit_R2": -0.335,
+   "in_sample_R2": 0.272,
+   "general_dominance": 0.262
+  }
+ ]
+}

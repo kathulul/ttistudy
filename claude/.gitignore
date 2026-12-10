@@ -3,3 +3,4 @@ __pycache__/
 graphify-out/cache/
 outputs/*/images/
 outputs/dryrun/
+outputs/v2_dryrun/
