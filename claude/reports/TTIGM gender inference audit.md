@@ -1,5 +1,7 @@
 # Reframe the portrait as the contribution
 
+> **Correction (10 Dec 2026):** a later check could not find arXiv 2602.00032, 2606.19881 or 2611.26584. Treat the FairFace-vs-DeepFace, Presidio-recall and "Represented but misread" claims below as unverified. Zaman & Garimella's gender F1 may be 0.76, not 0.90. See `Novelty check portrait gender inference.md`.
+
 **Bottom line**
 
 - **Text-only gender inference is already done.** LLMs infer sex from Reddit text at up to 85% top-1 ([Staab et al. 2024](https://arxiv.org/abs/2310.07298)). On PII-scrubbed real ChatGPT logs, gender is recovered at weighted F1 ≈ 0.90 ([Zaman & Garimella 2026, arXiv 2605.23820](https://arxiv.org/abs/2605.23820); *snippet only, full text not read*). A pilot at ~80% is not news on its own.
