@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+graphify-out/cache/
+outputs/*/images/
+outputs/dryrun/
